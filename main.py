@@ -61,7 +61,7 @@ from che168_scraper import (
 
 
 CALCULATE_CAR_TEXT = "Рассчитать Автомобиль (Encar, KBChaCha, KCar, Che168)"
-CHANNEL_USERNAME = "bratchikov_cars"
+CHANNEL_USERNAME = "import_azia_cars"
 
 # China (Che168) expense constants
 CHINA_FIRST_PAYMENT = 6600     # ¥6,600 задаток + отчет эксперта
@@ -361,7 +361,7 @@ def show_favorite_cars(message):
             # f"📌 *Статус:* {car_status}\n\n"
             f"[🔗 Ссылка на автомобиль]({car_link})\n\n"
             f"Для консультации:\n\n"
-            f"▪️ @bratchikov_cars (Юрий)\n"
+            f"▪️ @bratchikov_y (Юрий)\n"
         )
 
         # Создаём клавиатуру
@@ -2152,7 +2152,7 @@ def calculate_cost(link, message, user_type):
             f"🔗 <a href='{preview_link}'>Ссылка на автомобиль</a>\n\n"
             "Если данное авто попадает под санкции, пожалуйста уточните возможность отправки в вашу страну у меня:\n"
             f"▪️ @bratchikov_y (Юрий)\n\n"
-            "🔗 <a href='https://t.me/bratchikov_cars'>Официальный телеграм канал</a>\n"
+            "🔗 <a href='https://t.me/import_azia_cars'>Официальный телеграм канал</a>\n"
         )
 
         # Клавиатура с дальнейшими действиями
@@ -2614,7 +2614,7 @@ def complete_china_calculation(user_id, message):
         f"🔗 <a href='{link}'>Ссылка на автомобиль</a>\n\n"
         "Если данное авто попадает под санкции, пожалуйста уточните возможность отправки в вашу страну у меня:\n"
         f"▪️ @bratchikov_y (Юрий)\n\n"
-        "🔗 <a href='https://t.me/bratchikov_cars'>Официальный телеграм канал</a>\n"
+        "🔗 <a href='https://t.me/import_azia_cars'>Официальный телеграм канал</a>\n"
     )
 
     # Create keyboard
@@ -3677,7 +3677,7 @@ def process_car_price(message):
         f"🟰 Итого под ключ до Владивостока: <b>{format_number(car_data['total_cost_rub'])} ₽</b>\n\n"
         "Если данное авто попадает под санкции, пожалуйста уточните возможность отправки в вашу страну у меня:\n"
         f"▪️ @bratchikov_y (Юрий)\n\n"
-        "🔗 <a href='https://t.me/bratchikov_cars'>Официальный телеграм канал</a>\n"
+        "🔗 <a href='https://t.me/import_azia_cars'>Официальный телеграм канал</a>\n"
     )
 
     # Клавиатура с дальнейшими действиями
@@ -3957,7 +3957,7 @@ def process_china_car_price(message):
         f"🟰 Итого под ключ: <b>¥{format_number(int(total_cost_cny))}</b> | <b>{format_number(int(total_cost_rub))} ₽</b>\n\n"
         "Если данное авто попадает под санкции, пожалуйста уточните возможность отправки в вашу страну у меня:\n"
         f"▪️ @bratchikov_y (Юрий)\n\n"
-        "🔗 <a href='https://t.me/bratchikov_cars'>Официальный телеграм канал</a>\n"
+        "🔗 <a href='https://t.me/import_azia_cars'>Официальный телеграм канал</a>\n"
     )
 
     # Create keyboard
@@ -4241,7 +4241,7 @@ def handle_hp_input(message):
         f"🔗 <a href='{preview_link}'>Ссылка на автомобиль</a>\n\n"
         "Если данное авто попадает под санкции, пожалуйста уточните возможность отправки в вашу страну у меня:\n"
         f"▪️ @bratchikov_y (Юрий)\n\n"
-        "🔗 <a href='https://t.me/bratchikov_cars'>Официальный телеграм канал</a>\n"
+        "🔗 <a href='https://t.me/import_azia_cars'>Официальный телеграм канал</a>\n"
     )
 
     # Клавиатура
@@ -4433,7 +4433,7 @@ def handle_message(message):
         bot.send_message(message.chat.id, about_message)
 
     elif user_message == "Telegram-канал":
-        channel_link = "https://t.me/bratchikov_cars"
+        channel_link = "https://t.me/import_azia_cars"
         bot.send_message(
             message.chat.id, f"Подписывайтесь на наш Telegram-канал: {channel_link}"
         )

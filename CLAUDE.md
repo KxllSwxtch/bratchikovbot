@@ -14,4 +14,5 @@ Telegram bot for the company "Импорт без проблем" that calculate
 
 - The bot runs on a Timeweb VPS in Moscow as the systemd unit `bratchikovbot.service`, not on Heroku. Deploy with `./deploy.sh`; read logs with `./deploy.sh --logs`. Server details and Telegram connectivity troubleshooting are in the `vps-ops` skill.
 - Telegram is throttled from the VPS. Never remove `telebot.apihelper.CONNECT_TIMEOUT = 3` / `RETRY_ON_ERROR` in `main.py`: without them a dropped connection hangs for 30 s and the bot stops replying.
-- The subscription check on `/start` has always failed with `chat not found`, because `@bratchikov_cars` is not a channel the bot can see. Users just get the "subscribe" prompt; nothing else is gated.
+- The company Telegram channel is `@import_azia_cars` (`CHANNEL_USERNAME` in `main.py`). It replaced `@bratchikov_cars` on 2026-12-01. The manager contact is still `@bratchikov_y`.
+- The subscription check on `/start` (`get_chat_member` on the channel) only works if the bot is an admin of the channel. With the old `@bratchikov_cars` it always failed with `chat not found`, so users just got the "subscribe" prompt. Nothing else is gated.
